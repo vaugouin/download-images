@@ -12,7 +12,7 @@ definitions here.
 
 ---
 
-## Role in Agent BBB
+## Role in Cinephile App
 
 Acquisition / asset stage of the `vaugouin` multi-repo pipeline (shared MariaDB
 `T_WC_*`, ChromaDB). Mirrors every image of the `T_WC_TMDB_*_IMAGE` tables from
