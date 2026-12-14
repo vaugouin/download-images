@@ -58,7 +58,7 @@ files with mojibake.
 ---
 
 **Last Updated**: 2026-12-14
-**Current Version**: 1.0.16
+**Current Version**: 1.0.17
 
 ## Backlog (Nestor second-brain)
 
